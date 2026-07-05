@@ -1,0 +1,644 @@
+--------------------------------------------------------------------------------
+
+https://wetv.vip/en
+
+https://wetv.vip/en/play/oz5ppkfjx9niv57-Perfect_World
+  1st episode in series
+  notes:
+    * there doesn't seem to be a page for the series that doesn't begin video playback for an episode
+    * every episode page includes links to all other episodes in series
+
+https://wetv.vip/en/play/oz5ppkfjx9niv57/c0044wi672a-EP2%3A_Perfect_World
+  2nd episode in series
+
+--------------------------------------------------------------------------------
+
+view-source:https://wetv.vip/en/play/oz5ppkfjx9niv57-Perfect_World
+
+<link rel="canonical" href="https://wetv.vip/en/play/oz5ppkfjx9niv57/w00449zmsah-EP1%3A_Perfect_World"/>
+
+--------------------------------------------------------------------------------
+
+https://wetv.vip/en/play/oz5ppkfjx9niv57-Perfect_World
+
+https://play.wetv.vip/getvinfo?charge=0&otype=json&defnpayver=0&spau=1&spaudio=1&spwm=1&sphls=2&host=wetv.vip&refer=wetv.vip&ehost=https%3A%2F%2Fwetv.vip%2Fen%2Fplay%2Foz5ppkfjx9niv57%2Fw00449zmsah-EP1%253A_Perfect_World&sphttps=1&encryptVer=9.2&cKey=rn4BtwpcKSi1IM1Orq2-LnCjnt9oGcr0cPTTgC9kzEul_f4uOmcjTHhKR8Gv77I5OVpJ2wdezmoKCp7VHCeQghpn7L-B5s2BkbvjfzXFrHfRZfGXxJvB-InSgLc1-pLA3l32_IMO5cgsFjOj-NmZhE-NjjawCzIdF66cdsFdzz5jk7oKJWe8G27u7a5lOrH-ryZt0eR0ROyGX4WksGXkUJYnQqXKgvocvCDoQBra3Bby3kOuy43cujrNnW6ynA3HgMjEH_2O6YFgvHau9e0guf0sy3XBbxTjoubl_kpjGtt3E-eYw9m78-O5iLvs6cgFMIFo4-Uv88WlbKapm8l6gfITgZ2yaKFXe-ahfKEWwPD5-15JKGINyqwIVmQOk00lA7QvJ_1YIOcp9p1Elr4lkq63OtGduZ6ytFuchYpAkYUIipjMNFKUgaWh5C76s-RBJb7v83WZcJoCQg4woDzGxhUc8P6I0WRTHdvvToK8f8aABrXr7IfKz3U83XNMI9vPJLXrjQQEBARsuR3O&clip=4&guid=926df011687a8ed2e079b33781e9b621&flowid=02f93c861e865aa739f5ed17d763d8da&platform=4830201&sdtfrom=1002&appVer=2.8.44&unid=&auth_from=&auth_ext=&vid=w00449zmsah&defn=&fhdswitch=0&dtype=3&spsrt=2&tm=1782899382&lang_code=1491988&logintoken=&qimei=&spgzip=1&spcaptiontype=1&cmd=2&country_code=153560&cid=oz5ppkfjx9niv57&drm=0&multidrm=0&callback=getinfo_callback_586792
+
+getinfo_callback_586792({
+  "dltype": 3,
+  "em": 0,
+  "exem": 0,
+  "fl": {
+    "cnt": 5,
+    "fi": [{
+      "sl": 0,
+      "id": 323017,
+      "name": "ld",
+      "lmt": 0,
+      "sb": 0,
+      "cname": "144P",
+      "br": 0,
+      "profile": 4,
+      "drm": 0,
+      "type": 0,
+      "video": 21,
+      "audio": 1,
+      "fs": 26500023,
+      "super": 0,
+      "hdr10enh": 0,
+      "sname": "ld",
+      "resolution": "144P",
+      "recommend": 0,
+      "vfps": 0,
+      "tvmsr_v2": 0,
+      "tvmsr_reason_code": 4,
+      "tvmsrlmt": 0
+    }, {
+      "sl": 0,
+      "id": 323011,
+      "name": "sd",
+      "lmt": 0,
+      "sb": 0,
+      "cname": "360P",
+      "br": 0,
+      "profile": 4,
+      "drm": 0,
+      "type": 0,
+      "video": 21,
+      "audio": 1,
+      "fs": 58051297,
+      "super": 0,
+      "hdr10enh": 0,
+      "sname": "sd",
+      "resolution": "360P",
+      "recommend": 0,
+      "vfps": 0,
+      "tvmsr_v2": 0,
+      "tvmsr_reason_code": 4,
+      "tvmsrlmt": 0
+    }, {
+      "sl": 1,
+      "id": 323012,
+      "name": "hd",
+      "lmt": 0,
+      "sb": 0,
+      "cname": "480P",
+      "br": 102,
+      "profile": 4,
+      "drm": 0,
+      "type": 0,
+      "video": 21,
+      "audio": 1,
+      "fs": 126536373,
+      "super": 0,
+      "hdr10enh": 0,
+      "sname": "hd",
+      "resolution": "480P",
+      "recommend": 0,
+      "vfps": 0,
+      "tvmsr_v2": 1,
+      "tvmsr_reason_code": 0,
+      "tvmsrlmt": 0
+    }, {
+      "sl": 0,
+      "id": 323013,
+      "name": "shd",
+      "lmt": 0,
+      "sb": 0,
+      "cname": "720P",
+      "br": 0,
+      "profile": 4,
+      "drm": 0,
+      "type": 0,
+      "video": 21,
+      "audio": 1,
+      "fs": 209031139,
+      "super": 0,
+      "hdr10enh": 0,
+      "sname": "shd",
+      "resolution": "720P",
+      "recommend": 0,
+      "vfps": 0,
+      "tvmsr_v2": 1,
+      "tvmsr_reason_code": 0,
+      "tvmsrlmt": 1
+    }, {
+      "sl": 0,
+      "id": 323014,
+      "name": "fhd",
+      "lmt": 1,
+      "sb": 0,
+      "cname": "1080P",
+      "br": 0,
+      "profile": 4,
+      "drm": 0,
+      "type": 0,
+      "video": 21,
+      "audio": 1,
+      "fs": 368325057,
+      "super": 0,
+      "hdr10enh": 0,
+      "sname": "fhd",
+      "resolution": "1080P",
+      "recommend": 0,
+      "vfps": 0,
+      "tvmsr_v2": 0,
+      "tvmsr_reason_code": 4,
+      "tvmsrlmt": 0
+    }],
+    "strategyparam": {
+      "maxbitrate": 0,
+      "bandwidthlevel": 0
+    }
+  },
+  "fp2p": 1,
+  "hs": 0,
+  "ls": 0,
+  "ip": "75.223.35.211",
+  "preview": 1195,
+  "s": "o",
+  "sfl": {
+    "cnt": 10,
+    "fi": [{
+      "id": 53103,
+      "name": "English",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86A5852D5BC799D5FC08AD07B2F2FC7CD6967C237BF876A7BCDCE0D802B0BAF69E254B6D1FEA2BD7D44D3F05ADF1F18F872B131255CD885B1956EF8F46A03871/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53103",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86A5852D5BC799D5FC08AD07B2F2FC7CD6967C237BF876A7BCDCE0D802B0BAF69E254B6D1FEA2BD7D44D3F05ADF1F18F872B131255CD885B1956EF8F46A03871/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/AunAN9y9kyjqpkFJPuMiE4Es0anKnwXUT6HG9sMk1jFV9iQYlDYgOPdo1_ZJ11uk7CXvdA9b65TVx5TzVwPOLka6oKhzuvvNAOElJThWf4fybV6FW3CmtDmuGL79gr8qY0bH3jlW19QpLSAFcXhGsnIPN-uCUPsj/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/AunAN9y9kyjqpkFJPuMiE4Es0anKnwXUT6HG9sMk1jFV9iQYlDYgOPdo1_ZJ11uk7CXvdA9b65TVx5TzVwPOLka6oKhzuvvNAOElJThWf4fybV6FW3CmtDmuGL79gr8qY0bH3jlW19QpLSAFcXhGsnIPN-uCUPsj/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "EN",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "selected": 1,
+      "langId": 30,
+      "fs": 14444,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53106,
+      "name": "Thai",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A26EA505A5ADEC191FF9DA2EB6A6F3C2E729E730FD3932C9A43AA40903BBA3B3499A4B619DEE62C0AD2B8E1BC79E08FD5C6FABFB0E5178806A68FAB8497FC326B/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f431106.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53106",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f431106.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A26EA505A5ADEC191FF9DA2EB6A6F3C2E729E730FD3932C9A43AA40903BBA3B3499A4B619DEE62C0AD2B8E1BC79E08FD5C6FABFB0E5178806A68FAB8497FC326B/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f431106.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/9ORga2W1XsxVC8ZTZ8E1nSwMZhP1M3yo6OKqLomUjLyUH_W5MN35AdMxjfdXvhJOJxy-2ONfpCJtVUMXpnZGjW-S5YKv70vJ6qtwNxmL9pvY3BtsISLmoNIhHzcJiAHWdA0KZ0HtKwtEnFCgOKY72_jSAFlgZdFG/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f431106.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/9ORga2W1XsxVC8ZTZ8E1nSwMZhP1M3yo6OKqLomUjLyUH_W5MN35AdMxjfdXvhJOJxy-2ONfpCJtVUMXpnZGjW-S5YKv70vJ6qtwNxmL9pvY3BtsISLmoNIhHzcJiAHWdA0KZ0HtKwtEnFCgOKY72_jSAFlgZdFG/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f431106.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "TH",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 60,
+      "fs": 22521,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53707,
+      "name": "Vietnamese",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/01F6685B2DBF039BD2F60DF23E4850668C7ED8B63CCA38BBFAAF6816399C03CBA5342E8BDE3B0CB37E905FF9AE787630C712032FE6E5276DAA32CA878A487F6AE885AA868C42FE9FEBEC82C66AE9544CAC3426B88942C349FE9C1795D65E79B400CD1DAD1F00A949047EBA948009844160E9E119E0A67988B359EAE4AD9757A41B/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53707001.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53707",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53707001.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/01F6685B2DBF039BD2F60DF23E4850668C7ED8B63CCA38BBFAAF6816399C03CBA5342E8BDE3B0CB37E905FF9AE787630C712032FE6E5276DAA32CA878A487F6AE885AA868C42FE9FEBEC82C66AE9544CAC3426B88942C349FE9C1795D65E79B400CD1DAD1F00A949047EBA948009844160E9E119E0A67988B359EAE4AD9757A41B/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53707001.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/R00XYuW4KNJoS1GIKkX_Hk56NYPCkAnlscWrAfcP851K23-U8lto21hHLjauB9OB0pex4m1OFc7s05AfpTtUuwOME2eiW-aUJDIeVymR2VFGNLE_gxCEFrkpsZ-5R_JhxqUcoTuytkYO4fiuvN6IVBU37DO3i2B4/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53707001.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/R00XYuW4KNJoS1GIKkX_Hk56NYPCkAnlscWrAfcP851K23-U8lto21hHLjauB9OB0pex4m1OFc7s05AfpTtUuwOME2eiW-aUJDIeVymR2VFGNLE_gxCEFrkpsZ-5R_JhxqUcoTuytkYO4fiuvN6IVBU37DO3i2B4/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53707001.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "VI",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 70,
+      "fs": 15347,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53108,
+      "name": "Indonesian",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86E44CE7F374FF10A2EF161823BBAA8FC3E0DEF47EE58D99104CD17F73EFB7BC147EBE40B8B3A76F7E387FFFC7E92025F5CE227CB22B5FB4CBEE03BA2DB6FDFB/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f882108.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53108",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f882108.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86E44CE7F374FF10A2EF161823BBAA8FC3E0DEF47EE58D99104CD17F73EFB7BC147EBE40B8B3A76F7E387FFFC7E92025F5CE227CB22B5FB4CBEE03BA2DB6FDFB/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f882108.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/37DBT3JiZgqxcv1r8cmpqmRlJDR1ay_3E6ci1dfskbYQvRXoKmQTrqwj3f5OKncYytQz6HupQnn8TVThZXXzOkpPb57WkQpByaCwZrKlJHDoPb_suTdurDIO2TrRtRO-8ly7wk-8Yz2aaNGwbLFC5_k6V0av4tqm/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f882108.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/37DBT3JiZgqxcv1r8cmpqmRlJDR1ay_3E6ci1dfskbYQvRXoKmQTrqwj3f5OKncYytQz6HupQnn8TVThZXXzOkpPb57WkQpByaCwZrKlJHDoPb_suTdurDIO2TrRtRO-8ly7wk-8Yz2aaNGwbLFC5_k6V0av4tqm/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f882108.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "ID",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 80,
+      "fs": 13937,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53710,
+      "name": "Malay",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A68DEF676BC28552D65D67115859B17CB73E29F0C85F77390CC34A0458A58227848639AF881E92EC66C82D64599944B4A9A572CCFC7BC3D2142806F49B8FAC8E7/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f551710.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53710",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f551710.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A68DEF676BC28552D65D67115859B17CB73E29F0C85F77390CC34A0458A58227848639AF881E92EC66C82D64599944B4A9A572CCFC7BC3D2142806F49B8FAC8E7/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f551710.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/6F88SlyH6utkofEOZXJUGpxfFlg_gMmRVupNNZla5-OSmeQZuHfsQk6cllEg6LuBJyl_SildLEoInK-5xEPVrQ5PZ8h-3q7NGwUabI_sgbeZyLne_CAuOmUNcgOAJHPVAAxc8WlyScw94zWjOGqKQM26CxtyXWaV/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f551710.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/6F88SlyH6utkofEOZXJUGpxfFlg_gMmRVupNNZla5-OSmeQZuHfsQk6cllEg6LuBJyl_SildLEoInK-5xEPVrQ5PZ8h-3q7NGwUabI_sgbeZyLne_CAuOmUNcgOAJHPVAAxc8WlyScw94zWjOGqKQM26CxtyXWaV/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f551710.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "MS",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 100,
+      "fs": 14787,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53712,
+      "name": "Arabic",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/01F6685B2DBF039BD2F60DF23E4850668C7ED8B63CCA38BBFAAF6816399C03CBA5342E8BDE3B0CB37E905FF9AE787630C712032FE6E5276DAA32CA878A487F6AE885AA868C42FE9FEBEC82C66AE9544CACE47B30A31A7CB0435ED88A2D9061A0F32F58303004FE110588DD955BBF9DBBCEC8D2046FDB879C85A81716D83C0CD37C/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53712000.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53712",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53712000.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/01F6685B2DBF039BD2F60DF23E4850668C7ED8B63CCA38BBFAAF6816399C03CBA5342E8BDE3B0CB37E905FF9AE787630C712032FE6E5276DAA32CA878A487F6AE885AA868C42FE9FEBEC82C66AE9544CACE47B30A31A7CB0435ED88A2D9061A0F32F58303004FE110588DD955BBF9DBBCEC8D2046FDB879C85A81716D83C0CD37C/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53712000.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/LJOWdJAATFmLDGHgNuq8KVwPn2ykV-tEf1Vj6QfUbL5YGcF9IuhdOlSwdjsbtN3UbmoZlEF35_VBm4LcX_S83XrW6HbOwcH_vIT6Nx8BJcoqbmYFiH97id0KxPqYxZLyK7xFGf5nASZHh_SJ8IJQEhSWjvlKFyRU/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53712000.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/LJOWdJAATFmLDGHgNuq8KVwPn2ykV-tEf1Vj6QfUbL5YGcF9IuhdOlSwdjsbtN3UbmoZlEF35_VBm4LcX_S83XrW6HbOwcH_vIT6Nx8BJcoqbmYFiH97id0KxPqYxZLyK7xFGf5nASZHh_SJ8IJQEhSWjvlKFyRU/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53712000.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "AR",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 120,
+      "fs": 16162,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53713,
+      "name": "Japanese",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A32846C65DF8288D39AF33BC00B107C32A02DC17507F0741C69D9E20F8DC9444210197F1023F79789DAA72344F6F45AC37861F57016A4BAD88503EBE56A66DECA/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f907713.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53713",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f907713.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A32846C65DF8288D39AF33BC00B107C32A02DC17507F0741C69D9E20F8DC9444210197F1023F79789DAA72344F6F45AC37861F57016A4BAD88503EBE56A66DECA/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f907713.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/DJsyuAVaPju-AP-W0y3RUi8aT1gu-je7H1w_ZuSqd_ypi6PkGxgmzfkRSWWgK19Cd71GnhQ6CY57o4DlgtCc8Mkl8PIp6Vf9CiceA0xlYet-EqCuh0p6ffEVwW-FjzpMJ4mRTCCYciMYBS3UAYp2rKLvP5t6pMXA/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f907713.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/DJsyuAVaPju-AP-W0y3RUi8aT1gu-je7H1w_ZuSqd_ypi6PkGxgmzfkRSWWgK19Cd71GnhQ6CY57o4DlgtCc8Mkl8PIp6Vf9CiceA0xlYet-EqCuh0p6ffEVwW-FjzpMJ4mRTCCYciMYBS3UAYp2rKLvP5t6pMXA/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f907713.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "JA",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 130,
+      "fs": 15695,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53514,
+      "name": "Korean",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8AB94EE3ECD3F58D01C2DF0C494F72075C8DBF903D7196F3167467D94FC985C56DFE6F92CD728FE6AF80A7B9E5A696E99667A05E21D9F4AD45D8F48A498C19190A/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f538514.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53514",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f538514.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8AB94EE3ECD3F58D01C2DF0C494F72075C8DBF903D7196F3167467D94FC985C56DFE6F92CD728FE6AF80A7B9E5A696E99667A05E21D9F4AD45D8F48A498C19190A/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f538514.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/tXbmqADSOE289aT_LD2km76E16y8YAcqxn7vi4ezestLmmn-bthPHmHjsz-fnzfUDkVIiJ8-35RmuRvV_AuDS8qNjABFJvfyX_KlBkeIbcJIF9lzemW1IbQhVu0dth1iepqvqWQHHf8cAlTz1Ir-syw0-ShpKdPK/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f538514.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/tXbmqADSOE289aT_LD2km76E16y8YAcqxn7vi4ezestLmmn-bthPHmHjsz-fnzfUDkVIiJ8-35RmuRvV_AuDS8qNjABFJvfyX_KlBkeIbcJIF9lzemW1IbQhVu0dth1iepqvqWQHHf8cAlTz1Ir-syw0-ShpKdPK/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f538514.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "KO",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 140,
+      "fs": 14854,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53715,
+      "name": "Portuguese",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A4EFCDB1A238C5C6789669B4287DB44871AC7A1A694557800AB6B82CFFE50255BF39BA8DC8BDA074B96FE4874303A957AE6ED6C14A7A3FCFDD09D149AE7788031/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f309715.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53715",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f309715.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A4EFCDB1A238C5C6789669B4287DB44871AC7A1A694557800AB6B82CFFE50255BF39BA8DC8BDA074B96FE4874303A957AE6ED6C14A7A3FCFDD09D149AE7788031/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f309715.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/BV56yLlVVn0zdEmkiZj9rgfi7Cx_ElX1yDy-wSVuWV9ghqe58Grrk7JNb3VOAg-YpB0i_m-p_-EtAAeoUgeKTzKWvUdDmIW_6B53btcDFeOilVKWZzaXw4R7ktNzaCO7liZJOQHdLCe-tMRMs-gSI4kvSjNbg8k9/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f309715.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/BV56yLlVVn0zdEmkiZj9rgfi7Cx_ElX1yDy-wSVuWV9ghqe58Grrk7JNb3VOAg-YpB0i_m-p_-EtAAeoUgeKTzKWvUdDmIW_6B53btcDFeOilVKWZzaXw4R7ktNzaCO7liZJOQHdLCe-tMRMs-gSI4kvSjNbg8k9/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f309715.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "PT",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 150,
+      "fs": 14839,
+      "captionType": 3,
+      "subtitleScene": 0
+    }, {
+      "id": 53716,
+      "name": "Spanish",
+      "url": "https://cffaws.wetvinfo.com/svp_50125/018E70802EF5DA35C3B08E8531D8E1808CDB26FE6B3173DE2B4CF199FFD22512A27E4C8DB706B4652BFF15568FC9BFF3E8F681C3EF8046FB315803B265CB79714AD703BA396317E4AA1AE41E5E43940967A2ACF71D1786426B698422D48105E32F9224E52C44595897DBF4A93F6FC27E7B43853ACE1502ABBF985C95A888BBBAED/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f42716.vtt.m3u8?ver=4",
+      "keyid": "w00449zmsah.53716",
+      "filename": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f42716.vtt",
+      "urlList": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018E70802EF5DA35C3B08E8531D8E1808CDB26FE6B3173DE2B4CF199FFD22512A27E4C8DB706B4652BFF15568FC9BFF3E8F681C3EF8046FB315803B265CB79714AD703BA396317E4AA1AE41E5E43940967A2ACF71D1786426B698422D48105E32F9224E52C44595897DBF4A93F6FC27E7B43853ACE1502ABBF985C95A888BBBAED/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f42716.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.wetvinfo.com/svp_50125/AWkSKI5zYijmLO58BNH80ahMlvDCW6xrklfoRvRtdPQENHrNP9Op-Ekhrsdnz_gjN0_uv1OEzTl1FokQORLjIvJ2ARFreOLa_B8QVlm1cNhKVk6mq6U539VkCWXqtgMLuk2os11nx7u3feGYE3lfGAplSJojM6bI/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f42716.vtt.m3u8?ver=4"
+        }, {
+          "url": "http://subtitle.tc.qq.com/svp_50125/AWkSKI5zYijmLO58BNH80ahMlvDCW6xrklfoRvRtdPQENHrNP9Op-Ekhrsdnz_gjN0_uv1OEzTl1FokQORLjIvJ2ARFreOLa_B8QVlm1cNhKVk6mq6U539VkCWXqtgMLuk2os11nx7u3feGYE3lfGAplSJojM6bI/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f42716.vtt.m3u8?ver=4"
+        }]
+      },
+      "lang": "ES",
+      "captionTopHPercent": 86,
+      "captionBottomHPercent": 94,
+      "langId": 160,
+      "fs": 14816,
+      "captionType": 3,
+      "subtitleScene": 0
+    }],
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86A5852D5BC799D5FC08AD07B2F2FC7CD6967C237BF876A7BCDCE0D802B0BAF69E254B6D1FEA2BD7D44D3F05ADF1F18F872B131255CD885B1956EF8F46A03871/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt.m3u8?ver=4"
+  },
+  "tm": 1782899385,
+  "vl": {
+    "cnt": 1,
+    "vi": [{
+      "drm": 0,
+      "ch": 0,
+      "lnk": "w00449zmsah",
+      "ct": 21600,
+      "keyid": "w00449zmsah.323012",
+      "st": 2,
+      "pl": [{
+        "cnt": 3,
+        "pd": [{
+          "cd": 10,
+          "h": 45,
+          "w": 80,
+          "r": 10,
+          "c": 10,
+          "fmt": 323012,
+          "fn": "q1",
+          "url": "http://video-caps.wetvinfo.com/0/"
+        }, {
+          "cd": 10,
+          "h": 90,
+          "w": 160,
+          "r": 5,
+          "c": 5,
+          "fmt": 323012,
+          "fn": "q2",
+          "url": "http://video-caps.wetvinfo.com/0/"
+        }, {
+          "cd": 10,
+          "h": 135,
+          "w": 240,
+          "r": 5,
+          "c": 5,
+          "fmt": 323012,
+          "fn": "q3",
+          "url": "http://video-caps.wetvinfo.com/0/"
+        }]
+      }],
+      "logo": 0,
+      "ul": {
+        "ui": [{
+          "url": "https://cffaws.wetvinfo.com/svp_50125/018E70802EF5DA35C3B08E8531D8E1808CDB26FE6B3173DE2B4CF199FFD22512A27E4C8DB706B4652BFF15568FC9BFF3E8F681C3EF8046FB315803B265CB79714A7DD24AC8593BB01D76FFCFC375622624A604150FBB763E170744218EBD8F3A319C1BB51133CF91095A2FD20BE4C42F0C06A40C3C017FA837ABD989B45E676D35/",
+          "vt": 2657,
+          "hls": {
+            "pname": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts.m3u8",
+            "pt": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts.m3u8?ver=4",
+            "et": 1195
+          }
+        }, {
+          "url": "https://apd-vlive.apdcdn.tc.qq.com/wetvdefaultts.tc.qq.com/uwMRJfz-r5jAYaQXGdGnDNa47wxmj-p1Os_O5t_4amE/B_A_YRAqlJgvVaYHglAxaQJWh9NANJuxACC1NSdvGtAJnhr43LaHEvgSiNy2jhDbWowmcAOa0_fMr8Lyqonbwim6BKbp1EOfhfVwpSEr7TnYvI3nUwq2y6LumFffH2Qd66_lQvo8wGU93_iGZi2QGpkQ/svp_50125/5m5yEW2wZoGDLbiIGP6XV1ckyxPAvFNrkbB_8fkUm2pGPMnp4M2DzLwOl8Z6ohAfzN7Ndlye02pcLOeZ9gS1cyAsCDj155ikRONy3EGEKv3mknPcRzOqY9Qy1mEZJ6boW9BFhBOaSDROElgduxgm-FG8im1jIgHHXaLMoYDDanXfAIG7pk3v3sTT2WKU2TWXx6KTR5gBIKxDjJOvFqKpppwILUY52zmZd-M8EZtiwtZDo1Reh6TEk-WacxsSAESi/",
+          "vt": 2816,
+          "hls": {
+            "pname": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts.m3u8",
+            "pt": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts.m3u8?ver=4",
+            "et": 1195
+          }
+        }]
+      },
+      "wl": {
+        "wi": [{
+          "id": 46,
+          "x": 19,
+          "y": 19,
+          "w": 110,
+          "h": 35,
+          "a": 100,
+          "md5": "e2735c643c9d76ee04efbea555d2950b",
+          "url": "http://puui.qpic.cn/vupload/0/20190213_1550044111386_8kwy2pusxod.png/0",
+          "surl": "http://puui.qpic.cn/vupload/0/20190213_1550044111386_8kwy2pusxod.png/0",
+          "rw": 368
+        }]
+      },
+      "ai": {
+        "name": "Chinese [Original Audio]",
+        "sname": "ZH-CN",
+        "track": "ZH-CN"
+      },
+      "freeul": 0,
+      "td": "1195.00",
+      "type": 0,
+      "vid": "w00449zmsah",
+      "videotype": 1286,
+      "fc": 0,
+      "fmd5": "89b5a3df7ce3f6c15c9e578531e8530b",
+      "fn": "gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts",
+      "fps": "25.00",
+      "fs": 126536373,
+      "fst": 5,
+      "vr": 0,
+      "vst": 2,
+      "vh": 368,
+      "vw": 864,
+      "wh": 2.347826,
+      "tie": 0,
+      "hevc": 0,
+      "iflag": 0,
+      "uptime": 0,
+      "fvideo": 0,
+      "cached": 0,
+      "fvpint": 0,
+      "swhdcp": 0,
+      "sshot": 0,
+      "mshot": 0,
+      "head": 0,
+      "tail": 0,
+      "headbegin": 0,
+      "tailend": 0,
+      "mst": 0,
+      "ti": "EP1: Perfect World",
+      "etime": 21600,
+      "ht": "0;0",
+      "dsb": 0,
+      "br": 102,
+      "share": 1,
+      "encryption": "8265898"
+    }]
+  },
+  "login": 0
+})
+
+--------------------------------------------------------------------------------
+
+https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86A5852D5BC799D5FC08AD07B2F2FC7CD6967C237BF876A7BCDCE0D802B0BAF69E254B6D1FEA2BD7D44D3F05ADF1F18F872B131255CD885B1956EF8F46A03871/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt
+  English VTT caption
+
+--------------------------------------------------------------------------------
+
+extract captions:
+=================
+
+var getinfo_callback_586792 = function(vinfo) {
+  var captions = vinfo.sfl.fi
+    .map(caption => {
+      return {
+        lang: caption.lang,
+        name: caption.name,
+        url:  caption.url.replace(/\.m3u8.*$/, '')
+      }
+    })
+
+  console.log(JSON.stringify(captions, null, 2))
+
+  console.log('summary:', captions.map(c => `"${c.lang}" = ${c.name}`).sort().join(', '))
+}
+
+output:
+=======
+
+[
+  {
+    "lang": "EN",
+    "name": "English",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86A5852D5BC799D5FC08AD07B2F2FC7CD6967C237BF876A7BCDCE0D802B0BAF69E254B6D1FEA2BD7D44D3F05ADF1F18F872B131255CD885B1956EF8F46A03871/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f397103.vtt"
+  },
+  {
+    "lang": "TH",
+    "name": "Thai",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A26EA505A5ADEC191FF9DA2EB6A6F3C2E729E730FD3932C9A43AA40903BBA3B3499A4B619DEE62C0AD2B8E1BC79E08FD5C6FABFB0E5178806A68FAB8497FC326B/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f431106.vtt"
+  },
+  {
+    "lang": "VI",
+    "name": "Vietnamese",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/01F6685B2DBF039BD2F60DF23E4850668C7ED8B63CCA38BBFAAF6816399C03CBA5342E8BDE3B0CB37E905FF9AE787630C712032FE6E5276DAA32CA878A487F6AE885AA868C42FE9FEBEC82C66AE9544CAC3426B88942C349FE9C1795D65E79B400CD1DAD1F00A949047EBA948009844160E9E119E0A67988B359EAE4AD9757A41B/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53707001.vtt"
+  },
+  {
+    "lang": "ID",
+    "name": "Indonesian",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A86E44CE7F374FF10A2EF161823BBAA8FC3E0DEF47EE58D99104CD17F73EFB7BC147EBE40B8B3A76F7E387FFFC7E92025F5CE227CB22B5FB4CBEE03BA2DB6FDFB/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f882108.vtt"
+  },
+  {
+    "lang": "MS",
+    "name": "Malay",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A68DEF676BC28552D65D67115859B17CB73E29F0C85F77390CC34A0458A58227848639AF881E92EC66C82D64599944B4A9A572CCFC7BC3D2142806F49B8FAC8E7/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f551710.vtt"
+  },
+  {
+    "lang": "AR",
+    "name": "Arabic",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/01F6685B2DBF039BD2F60DF23E4850668C7ED8B63CCA38BBFAAF6816399C03CBA5342E8BDE3B0CB37E905FF9AE787630C712032FE6E5276DAA32CA878A487F6AE885AA868C42FE9FEBEC82C66AE9544CACE47B30A31A7CB0435ED88A2D9061A0F32F58303004FE110588DD955BBF9DBBCEC8D2046FDB879C85A81716D83C0CD37C/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f53712000.vtt"
+  },
+  {
+    "lang": "JA",
+    "name": "Japanese",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A32846C65DF8288D39AF33BC00B107C32A02DC17507F0741C69D9E20F8DC9444210197F1023F79789DAA72344F6F45AC37861F57016A4BAD88503EBE56A66DECA/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f907713.vtt"
+  },
+  {
+    "lang": "KO",
+    "name": "Korean",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8AB94EE3ECD3F58D01C2DF0C494F72075C8DBF903D7196F3167467D94FC985C56DFE6F92CD728FE6AF80A7B9E5A696E99667A05E21D9F4AD45D8F48A498C19190A/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f538514.vtt"
+  },
+  {
+    "lang": "PT",
+    "name": "Portuguese",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018F85D3BBAE1D2BADB0C3DDFB08B931CFF4008C59BCC96C2B24D1C47B23FCF6214A69F2023FE0F3C86EFEBF0112CDBF5F77CD87E39842875659E9AE141205BB8A4EFCDB1A238C5C6789669B4287DB44871AC7A1A694557800AB6B82CFFE50255BF39BA8DC8BDA074B96FE4874303A957AE6ED6C14A7A3FCFDD09D149AE7788031/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f309715.vtt"
+  },
+  {
+    "lang": "ES",
+    "name": "Spanish",
+    "url": "https://cffaws.wetvinfo.com/svp_50125/018E70802EF5DA35C3B08E8531D8E1808CDB26FE6B3173DE2B4CF199FFD22512A27E4C8DB706B4652BFF15568FC9BFF3E8F681C3EF8046FB315803B265CB79714AD703BA396317E4AA1AE41E5E43940967A2ACF71D1786426B698422D48105E32F9224E52C44595897DBF4A93F6FC27E7B43853ACE1502ABBF985C95A888BBBAED/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f42716.vtt"
+  }
+]
+
+summary: "AR" = Arabic, "EN" = English, "ES" = Spanish, "ID" = Indonesian, "JA" = Japanese, "KO" = Korean, "MS" = Malay, "PT" = Portuguese, "TH" = Thai, "VI" = Vietnamese
+
+--------------------------------------------------------------------------------
+
+extract video URLs:
+===================
+
+var getinfo_callback_586792 = function(vinfo) {
+  var videos = []
+
+  for (var vi of vinfo.vl.vi) {
+    for (var video of vi.ul.ui) {
+      videos.push(
+        video.url + video.hls.pt
+      )
+    }
+  }
+
+  console.log(JSON.stringify(videos, null, 2))
+}
+
+output:
+=======
+
+[
+  "https://cffaws.wetvinfo.com/svp_50125/018E70802EF5DA35C3B08E8531D8E1808CDB26FE6B3173DE2B4CF199FFD22512A27E4C8DB706B4652BFF15568FC9BFF3E8F681C3EF8046FB315803B265CB79714A7DD24AC8593BB01D76FFCFC375622624A604150FBB763E170744218EBD8F3A319C1BB51133CF91095A2FD20BE4C42F0C06A40C3C017FA837ABD989B45E676D35/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts.m3u8?ver=4",
+  "https://apd-vlive.apdcdn.tc.qq.com/wetvdefaultts.tc.qq.com/uwMRJfz-r5jAYaQXGdGnDNa47wxmj-p1Os_O5t_4amE/B_A_YRAqlJgvVaYHglAxaQJWh9NANJuxACC1NSdvGtAJnhr43LaHEvgSiNy2jhDbWowmcAOa0_fMr8Lyqonbwim6BKbp1EOfhfVwpSEr7TnYvI3nUwq2y6LumFffH2Qd66_lQvo8wGU93_iGZi2QGpkQ/svp_50125/5m5yEW2wZoGDLbiIGP6XV1ckyxPAvFNrkbB_8fkUm2pGPMnp4M2DzLwOl8Z6ohAfzN7Ndlye02pcLOeZ9gS1cyAsCDj155ikRONy3EGEKv3mknPcRzOqY9Qy1mEZJ6boW9BFhBOaSDROElgduxgm-FG8im1jIgHHXaLMoYDDanXfAIG7pk3v3sTT2WKU2TWXx6KTR5gBIKxDjJOvFqKpppwILUY52zmZd-M8EZtiwtZDo1Reh6TEk-WacxsSAESi/gzc_1000117_0b53jeaasaaavqaets73nrrm2sodbfhqadca.f323012.ts.m3u8?ver=4"
+]
+
+notes:
+======
+  * video URLs work
+  * nothing else is needed (ex: Referer header, DRM license)
+
+--------------------------------------------------------------------------------
+
+status:
+=======
+  * this API endpoint returns all of the data required
+  * I haven't yet looked into how to construct the request for this API endpoint.. TBD
+
+--------------------------------------------------------------------------------
+
+https://github.com/yt-dlp/yt-dlp/raw/master/yt_dlp/extractor/tencent.py
+
+notes:
+======
+  * I cheated.. and looked at how the yt-dlp extractor for this site works
+  * glad I did.. it's very complicated,
+    but should be easy to port the logic from Python
+  * this is going to require JS features of ES6:
+    - ArrayBuffer, Uint8Array
+    - window.crypto.subtle
+      * HTTPS only
+
+--------------------------------------------------------------------------------
