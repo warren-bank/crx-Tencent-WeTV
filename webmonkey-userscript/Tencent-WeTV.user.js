@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Tencent WeTV
 // @description  Watch videos in external player.
-// @version      1.0.0
+// @version      1.1.0
 // @include      /^https?:\/\/(?:www\.)?wetv\.vip\/(?:[^?#]+\/)?play/.+$/
 // @icon         https://vfiles.wetvinfo.com/vupload/20200713/favicon.ico
 // @run-at       document-end
@@ -19,8 +19,19 @@
 
 // ----------------------------------------------------------------------------- constants
 
+var constants = {
+  "user_options": {
+    "VIP": {
+      "HIDE":      0,
+      "SHOW_INFO": 1,
+      "SHOW":      2
+    }
+  }
+}
+
 var user_options = {
   "common": {
+    "VIP":              constants.user_options.VIP.HIDE,
     "caption_language": "EN",       // language code (null = no captions, "AR" = Arabic, "EN" = English, "ES" = Spanish, "ID" = Indonesian, "JA" = Japanese, "KO" = Korean, "MS" = Malay, "PT" = Portuguese, "TH" = Thai, "VI" = Vietnamese)
     "corsproxy":        true
   },
@@ -630,14 +641,15 @@ var inspect_dom = function() {
 
     all_videos = data.videoList
       .filter(function(obj) {
-        return obj.isFree && !obj.isTrailer
+        return !obj.isTrailer && (obj.isFree || user_options.common.VIP)
       })
       .map(function(obj) {
         return {
           video_id:    obj.vid,
           title:       obj.title,
           description: obj.desc,
-          duration:    obj.duration
+          duration:    obj.duration,
+          is_VIP:      !obj.isFree
         }
       })
   }
@@ -651,29 +663,30 @@ var inspect_dom = function() {
 
 // ------------------------------------- constants
 
-var strings = {
-  "button_download_video":          "Get Video URL",
-  "button_start_video":             "Start Video",
-  "button_unavailable_video":       "Video Is Not Available",
-  "episode_labels": {
-    "title":                        "title:",
-    "time_duration":                "length:",
-    "summary":                      "summary:"
+var DOM = {
+  "strings": {
+    "button_download_video":          "Get Video URL",
+    "button_start_video":             "Start Video",
+    "button_unavailable_video":       "Video Is Not Available",
+    "episode_labels": {
+      "title":                        "title:",
+      "time_duration":                "length:",
+      "summary":                      "summary:"
+    },
+    "episode_units": {
+      "duration_hour":                "hour",
+      "duration_hours":               "hours",
+      "duration_minutes":             "minutes"
+    }
   },
-  "episode_units": {
-    "duration_hour":                "hour",
-    "duration_hours":               "hours",
-    "duration_minutes":             "minutes"
-  }
-}
-
-var constants = {
-  "dom_classes": {
-    "div_episodes":                 "episodes",
-    "div_webcast_icons":            "icons-container"
-  },
-  "img_urls": {
-    "base_webcast_reloaded_icons":  "https://github.com/warren-bank/crx-webcast-reloaded/raw/gh-pages/chrome_extension/2-release/popup/img/"
+  "constants": {
+    "dom_classes": {
+      "div_episodes":                 "episodes",
+      "div_webcast_icons":            "icons-container"
+    },
+    "img_urls": {
+      "base_webcast_reloaded_icons":  "https://github.com/warren-bank/crx-webcast-reloaded/raw/gh-pages/chrome_extension/2-release/popup/img/"
+    }
   }
 }
 
@@ -716,13 +729,13 @@ var reinitialize_dom = function() {
       '  display: none !important;',
       '}',
 
-      'body > div.' + constants.dom_classes.div_episodes + ' {',
+      'body > div.' + DOM.constants.dom_classes.div_episodes + ' {',
       '  display: block !important;',
       '}',
 
       // --------------------------------------------------- series title
 
-      'div.' + constants.dom_classes.div_episodes + ' > h2 {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > h2 {',
       '  display: block;',
       '  margin: 0;',
       '  padding: 0.5em;',
@@ -732,7 +745,7 @@ var reinitialize_dom = function() {
       '  color: #000;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > h2 + ul > li:first-child {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > h2 + ul > li:first-child {',
       '  margin-top: 0;',
       '  border-top-style: none;',
       '  padding-top: 0;',
@@ -740,7 +753,7 @@ var reinitialize_dom = function() {
 
       // --------------------------------------------------- series description
 
-      'div.' + constants.dom_classes.div_episodes + ' > blockquote {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > blockquote {',
       '  display: block;',
       '  background-color: #eee;',
       '  padding: 0.5em 1em;',
@@ -749,53 +762,53 @@ var reinitialize_dom = function() {
 
       // --------------------------------------------------- CSS: episodes
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul {',
       '  list-style: none;',
       '  margin: 0;',
       '  padding: 0;',
       '  padding-left: 1em;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li {',
       '  list-style: none;',
       '  margin-top: 0.5em;',
       '  border-top: 1px solid #999;',
       '  padding-top: 0.5em;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li > table {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li > table {',
       '  min-height: 70px;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li > table td:first-child {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li > table td:first-child {',
       '  font-style: italic;',
       '  padding-right: 1em;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li > table td > a {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li > table td > a {',
       '  display: inline-block;',
       '  margin: 0;',
       '  color: blue;',
       '  text-decoration: none;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li > blockquote {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li > blockquote {',
       '  display: block;',
       '  background-color: #eee;',
       '  padding: 0.5em 1em;',
       '  margin: 0;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li > button {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li > button {',
       '  margin: 0.75em 0;',
       '}',
 
-      'div.' + constants.dom_classes.div_episodes + ' > ul > li > div.' + constants.dom_classes.div_webcast_icons + ' {',
+      'div.' + DOM.constants.dom_classes.div_episodes + ' > ul > li > div.' + DOM.constants.dom_classes.div_webcast_icons + ' {',
       '}',
 
       // --------------------------------------------------- CSS: EPG data (links to tools on Webcast Reloaded website)
 
-      'div.' + constants.dom_classes.div_webcast_icons + ' {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' {',
       '  display: block;',
       '  position: relative;',
       '  z-index: 1;',
@@ -810,53 +823,53 @@ var reinitialize_dom = function() {
       '  border-radius: 14px;',
       '}',
 
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.chromecast > img,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.airplay,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.airplay > img,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.proxy,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.proxy > img,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.video-link,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.video-link > img {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.chromecast > img,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.airplay,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.airplay > img,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.proxy,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.proxy > img,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.video-link,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.video-link > img {',
       '  display: block;',
       '  width: 25px;',
       '  height: 25px;',
       '}',
 
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.airplay,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.proxy,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.video-link {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.airplay,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.proxy,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.video-link {',
       '  position: absolute;',
       '  z-index: 1;',
       '  text-decoration: none;',
       '}',
 
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.airplay {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.airplay {',
       '  top: 0;',
       '}',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.proxy,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.video-link {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.proxy,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.video-link {',
       '  bottom: 0;',
       '}',
 
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.proxy {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.chromecast,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.proxy {',
       '  left: 0;',
       '}',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.airplay,',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.video-link {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.airplay,',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.video-link {',
       '  right: 0;',
       '}',
-      'div.' + constants.dom_classes.div_webcast_icons + ' > a.airplay + a.video-link {',
+      'div.' + DOM.constants.dom_classes.div_webcast_icons + ' > a.airplay + a.video-link {',
       '  right: 17px; /* (60 - 25)/2 to center when there is no proxy icon */',
       '}',
 
       '</style>'
     ],
     "body": [
-      '<div class="' + constants.dom_classes.div_episodes + '"></div>'
+      '<div class="' + DOM.constants.dom_classes.div_episodes + '"></div>'
     ]
   }
 
@@ -888,13 +901,13 @@ var make_webcast_reloaded_div = function(video_url, caption_url, referer_url) {
   var div = make_element('div')
 
   var html = [
-    '<a target="_blank" class="chromecast" href="' + webcast_reloaded_urls.chromecast_sender + '" title="Chromecast Sender"><img src="'       + constants.img_urls.base_webcast_reloaded_icons + 'chromecast.png"></a>',
-    '<a target="_blank" class="airplay" href="'    + webcast_reloaded_urls.airplay_sender    + '" title="ExoAirPlayer Sender"><img src="'     + constants.img_urls.base_webcast_reloaded_icons + 'airplay.png"></a>',
-    '<a target="_blank" class="proxy" href="'      + webcast_reloaded_urls.proxy             + '" title="HLS-Proxy Configuration"><img src="' + constants.img_urls.base_webcast_reloaded_icons + 'proxy.png"></a>',
-    '<a target="_blank" class="video-link" href="' + video_url                                 + '" title="direct link to video"><img src="'    + constants.img_urls.base_webcast_reloaded_icons + 'video_link.png"></a>'
+    '<a target="_blank" class="chromecast" href="' + webcast_reloaded_urls.chromecast_sender + '" title="Chromecast Sender"><img src="'       + DOM.constants.img_urls.base_webcast_reloaded_icons + 'chromecast.png"></a>',
+    '<a target="_blank" class="airplay" href="'    + webcast_reloaded_urls.airplay_sender    + '" title="ExoAirPlayer Sender"><img src="'     + DOM.constants.img_urls.base_webcast_reloaded_icons + 'airplay.png"></a>',
+    '<a target="_blank" class="proxy" href="'      + webcast_reloaded_urls.proxy             + '" title="HLS-Proxy Configuration"><img src="' + DOM.constants.img_urls.base_webcast_reloaded_icons + 'proxy.png"></a>',
+    '<a target="_blank" class="video-link" href="' + video_url                                 + '" title="direct link to video"><img src="'    + DOM.constants.img_urls.base_webcast_reloaded_icons + 'video_link.png"></a>'
   ]
 
-  div.setAttribute('class', constants.dom_classes.div_webcast_icons)
+  div.setAttribute('class', DOM.constants.dom_classes.div_webcast_icons)
   div.innerHTML = html.join("\n")
 
   return div
@@ -916,7 +929,7 @@ var download_video = function(video_id, block_element, old_button) {
       add_start_video_button(video_url, video_type, caption_url, block_element, old_button)
     }
     else {
-      old_button.innerHTML = strings.button_unavailable_video
+      old_button.innerHTML = DOM.strings.button_unavailable_video
       old_button.disabled  = true
     }
   }
@@ -944,7 +957,7 @@ var make_start_video_button = function(video_url, video_type, caption_url) {
   button.setAttribute('x-video-url',   video_url   || '')
   button.setAttribute('x-video-type',  video_type  || '')
   button.setAttribute('x-caption-url', caption_url || '')
-  button.innerHTML = strings.button_start_video
+  button.innerHTML = DOM.strings.button_start_video
   button.addEventListener("click", onclick_start_video_button)
 
   return button
@@ -973,11 +986,11 @@ var get_ms_duration_time_string = function(ms) {
 
   if (mins >= 60) {
     hours       = Math.floor(mins / 60)
-    time_string = hours + ' ' + ((hours < 2) ? strings.episode_units.duration_hour : strings.episode_units.duration_hours) + ', '
+    time_string = hours + ' ' + ((hours < 2) ? DOM.strings.episode_units.duration_hour : DOM.strings.episode_units.duration_hours) + ', '
     mins        = mins % 60
   }
 
-  return time_string + mins + ' ' + strings.episode_units.duration_minutes
+  return time_string + mins + ' ' + DOM.strings.episode_units.duration_minutes
 }
 
 var make_episode_listitem_html = function(video) {
@@ -1000,17 +1013,21 @@ var make_episode_listitem_html = function(video) {
   if (video.title && video.url)
     video.title = '<a target="_blank" href="' + video.url + '">' + video.title + '</a>'
   if (video.title)
-    append_tr([strings.episode_labels.title, video.title])
+    append_tr([DOM.strings.episode_labels.title, video.title])
   if (video.duration)
-    append_tr([strings.episode_labels.time_duration, video.duration])
+    append_tr([DOM.strings.episode_labels.time_duration, video.duration])
   if (video.description)
-    append_tr(strings.episode_labels.summary, 2)
+    append_tr(DOM.strings.episode_labels.summary, 2)
 
   var html = ['<table>' + tr.join("\n") + '</table>']
   if (video.description)
     html.push('<blockquote>' + video.description + '</blockquote>')
 
-  return '<li x-episode-id="' + video.video_id + '">' + html.join("\n") + '</li>'
+  var info = (video.is_VIP && (user_options.common.VIP === constants.user_options.VIP.SHOW_INFO))
+    ? ' class="info"'
+    : ''
+
+  return '<li x-episode-id="' + video.video_id + '"' + info + '>' + html.join("\n") + '</li>'
 }
 
 // -------------------------------------
@@ -1025,7 +1042,7 @@ var onclick_download_show_video_button = function(event) {
   video_id = button.getAttribute('x-episode-id')
   if (!video_id) return
 
-  episodes_div = unsafeWindow.document.querySelector('div.' + constants.dom_classes.div_episodes)
+  episodes_div = unsafeWindow.document.querySelector('div.' + DOM.constants.dom_classes.div_episodes)
   if (!episodes_div) return
 
   episode_item = episodes_div.querySelector('li[x-episode-id="' + video_id + '"]')
@@ -1038,14 +1055,14 @@ var make_download_show_video_button = function(video_id) {
   var button = make_element('button')
 
   button.setAttribute('x-episode-id', video_id)
-  button.innerHTML = strings.button_download_video
+  button.innerHTML = DOM.strings.button_download_video
   button.addEventListener("click", onclick_download_show_video_button)
 
   return button
 }
 
 var add_episode_div_buttons = function(episodes_div) {
-  var episode_items = episodes_div.querySelectorAll('li[x-episode-id]')
+  var episode_items = episodes_div.querySelectorAll('li[x-episode-id]:not(.info)')
   var episode_item, video_id, button
 
   for (var i=0; i < episode_items.length; i++) {
@@ -1066,7 +1083,7 @@ var display_episodes = function() {
 
   reinitialize_dom()
 
-  episodes_div = unsafeWindow.document.querySelector('div.' + constants.dom_classes.div_episodes)
+  episodes_div = unsafeWindow.document.querySelector('div.' + DOM.constants.dom_classes.div_episodes)
   if (!episodes_div) return
 
   html = []
